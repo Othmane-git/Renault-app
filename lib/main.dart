@@ -26,7 +26,7 @@ class CounterPage extends ConsumerWidget {
     return Scaffold(
       appBar: AppBar(title: Text("Counter")),
       body: Center(
-        child: Text("Counter value = $counterState"),
+        child: Text("Counter value = $counterState",style: TextStyle(fontSize: 23),),
       ),
       floatingActionButton: Row(
         mainAxisAlignment: MainAxisAlignment.end,
