@@ -19,3 +19,7 @@ class CounterNotifier extends Notifier<int>{
 final counterProvider = NotifierProvider<CounterNotifier,int>(
   () => CounterNotifier(),
 );
+
+final stepProvider = Provider<int>((ref){
+  return 2;
+});
