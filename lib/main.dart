@@ -31,9 +31,9 @@ class CounterPage extends ConsumerWidget {
       floatingActionButton: Row(
         mainAxisAlignment: MainAxisAlignment.end,
         children: [
-          FloatingActionButton.small(onPressed: (){},child: Icon(Icons.remove),),
-          FloatingActionButton.small(onPressed: (){},child: Icon(Icons.add),),
-          FloatingActionButton.small(onPressed: (){},child: Icon(Icons.refresh),),
+          FloatingActionButton.small(onPressed: (){ref.read(counterProvider.notifier).decrement();},child: Icon(Icons.remove),),
+          FloatingActionButton.small(onPressed: (){ref.read(counterProvider.notifier).increment();},child: Icon(Icons.add),),
+          FloatingActionButton.small(onPressed: (){ref.refresh(counterProvider);},child: Icon(Icons.refresh),),
         ],
       ),
     );
